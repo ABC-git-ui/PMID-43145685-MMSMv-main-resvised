@@ -1,0 +1,129 @@
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Epoch 0
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Epoch 0
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Epoch 0
+Seed 0
+Start loading data
+Splitting dataset with Seed = 0.
+Dataset size: 2039    Train size: 1631    Val size: 203    Test size: 205
+Training Model
+Epoch 0
+Train auc = 0.686122
+Train_loss = 35.029245
+Validation auc = 0.705265
+val_loss = 2.945022
+Epoch 1
+Train auc = 0.774998
+Train_loss = 28.364234
+Validation auc = 0.774327
+val_loss = 2.667320
+Epoch 2
+Train auc = 0.795604
+Train_loss = 25.798168
+Validation auc = 0.779651
+val_loss = 2.863338
+Epoch 3
+Train auc = 0.816374
+Train_loss = 24.492274
+Validation auc = 0.780243
+val_loss = 2.844192
+Epoch 4
+Train auc = 0.822255
+Train_loss = 23.997895
+Validation auc = 0.798876
+val_loss = 2.692489
+Epoch 5
+Train auc = 0.824524
+Train_loss = 23.085638
+Validation auc = 0.808193
+val_loss = 2.620703
+Epoch 6
+Train auc = 0.827699
+Train_loss = 23.183123
+Validation auc = 0.818397
+val_loss = 2.290418
+Epoch 7
+Train auc = 0.826431
+Train_loss = 23.266156
+Validation auc = 0.805827
+val_loss = 2.484316
+Epoch 8
+Train auc = 0.827811
+Train_loss = 23.262047
+Validation auc = 0.814848
+val_loss = 2.478264
+Epoch 9
+Train auc = 0.826354
+Train_loss = 22.807234
+Validation auc = 0.818841
+val_loss = 2.432062
+Epoch 10
+Train auc = 0.829002
+Train_loss = 22.622834
+Validation auc = 0.829045
+val_loss = 2.321765
+Epoch 11
+Train auc = 0.829720
+Train_loss = 22.782125
+Validation auc = 0.818841
+val_loss = 2.366901
+Epoch 12
+Train auc = 0.823977
+Train_loss = 22.768773
+Validation auc = 0.833629
+val_loss = 2.413376
+Epoch 13
+Train auc = 0.829218
+Train_loss = 23.040849
+Validation auc = 0.822538
+val_loss = 2.576694
+Epoch 14
+Train auc = 0.829293
+Train_loss = 21.997543
+Validation auc = 0.822390
+val_loss = 2.344746
+Epoch 15
+Train auc = 0.830031
+Train_loss = 22.518730
+Validation auc = 0.816179
+val_loss = 2.379388
+Epoch 16
+Train auc = 0.825355
+Train_loss = 22.352695
+Validation auc = 0.809820
+val_loss = 2.466822
+Epoch 17
